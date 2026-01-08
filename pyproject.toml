@@ -1,20 +1,13 @@
 [project]
-name = "data-project-template"
+name = "maf-agentic-workflow"
 version = "0.1.0"
-description = "A template for data science and machine learning projects"
+description = "A proof-of-concept of a multi-agent orchestration in agentic workflow using Microsoft Agent Framework (MAF)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "ipykernel~=6.29.5",
-    "ipywidgets~=8.1.5",
-    "matplotlib~=3.10.0",
-    "numpy~=2.2.0",
-    "openpyxl~=3.1.5",
-    "pandas~=2.2.3",
-    "plotly~=5.24.1",
-    "scikit-learn~=1.6.0",
-    "seaborn~=0.13.2",
-    "tqdm~=4.67.1",
+    "agent-framework~=1.0.0b260107",
+    "graphviz>=0.21",
+    "python-dotenv>=1.2.1",
 ]
 
 [dependency-groups]

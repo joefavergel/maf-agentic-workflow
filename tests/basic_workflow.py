@@ -7,7 +7,7 @@ import asyncio
 from agent_framework import AgentRunEvent, WorkflowBuilder, WorkflowViz
 from agent_framework.observability import configure_otel_providers
 
-from src.config import client
+from app.config import chat_client
 
 configure_otel_providers()
 
@@ -31,14 +31,14 @@ Prerequisites:
 
 async def main():
     """Build and run a simple two node agent workflow: Writer then Reviewer."""
-    writer_agent = client.create_agent(
+    writer_agent = chat_client.create_agent(
         instructions=(
             "You are an excellent content writer. You create new content and edit contents based on the feedback."
         ),
         name="writer",
     )
 
-    reviewer_agent = client.create_agent(
+    reviewer_agent = chat_client.create_agent(
         instructions=(
             "You are an excellent content reviewer."
             "Provide actionable feedback to the writer about the provided content."

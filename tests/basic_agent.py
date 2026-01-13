@@ -1,6 +1,6 @@
 import asyncio
 
-from src.config import client
+from app.config import client
 
 agent = client.create_agent(
     instructions="""

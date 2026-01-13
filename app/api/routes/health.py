@@ -3,8 +3,9 @@ from enum import Enum
 from fastapi import APIRouter, status
 from pydantic import BaseModel, Field
 
-from app.config import settings
+from app.config import get_settings
 
+settings = get_settings()
 router = APIRouter()
 
 
